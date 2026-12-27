@@ -40,7 +40,7 @@ Tic-Tac-Toe/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Abhishek-ky/tic-tac-toe.git
    ```
 
 2. Open the project folder.
