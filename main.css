@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+    font-family:'Courier New', Courier, monospace ;
+}
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV9BKWz8wYA3_U_BNfnpGCDCpRabD6fZ2IA4od26cekQ&s=10");
+  background-size: cover;         /* Scales image to fill the screen */
+  background-position: center;    /* Centers the image */
+  background-repeat: no-repeat;   /* Prevents tiling */
+  background-attachment: fixed;   /* Keeps image fixed while scrolling */
+  min-height: 100vh;              /* Covers 100% of the viewport height */
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    margin-top: 100px;
+}
+.row{
+    display: flex;
+}
+.col{
+    height: 100px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 120px;
+}
+.row{
+    height: 100px;
+    width: 300px;
+}
+.col1,.col2{
+    border-right: 4px solid black;
+}
+.row1,.row2{
+    border-bottom: 4px solid black;
+}
+button{
+    margin-top: 20px;
+    width: 80px;
+    height: 30px;
+    background-color: wheat;
+    color: black;
+}
+.win{
+    margin-top: 20px;
+    color: black;
+    font-size: 40px;
+}
